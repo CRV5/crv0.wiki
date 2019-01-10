@@ -3,14 +3,16 @@ ISA feature determination
    b. following expansion to full G sets
 
 Reference / Warm-up
-   a. setup runtime env
-   b. setup simulation env
-   c. run with existing core and examine outcome
+   a. reference : RI5CY, Ariane
+   b. setup runtime env
+   c. setup simulation env
+   d. run with existing core and examine outcome
 
 Architecture
    a. Single core
-   b. cache structure
-   c. branch prediction
-   d. execution order
-   e. pipe stage
-   f. RS profile
+   b. cache structure - TBD
+   c. branch prediction - TBD
+   d. execution order - TBD
+   e. pipe stage - TBD
+   f. RS profile - TBD
+   g. ALU profile - TBD
